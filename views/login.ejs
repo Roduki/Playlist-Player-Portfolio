@@ -1,0 +1,23 @@
+<link rel="stylesheet" href="/css/style_login.css">
+<div class="logincontainer">
+    <h1>
+        ログイン
+    </h1>
+    <% if (errors.length > 0){ %>
+        <ul class="errors">
+        <%errors.forEach(error => { %>
+          <li><%= error %></li>
+        <% }); %>
+        </ul>
+      <% } %>
+    <form method="POST" action="/login">
+        <div class="left"><p>ユーザー名</p></div>
+        <input type="text" class="textbox" name="username">
+        <div class="left"><p>パスワード</p></div>
+        <input type="password" class="textbox" name="password">
+        <input type="submit" value="ログイン" class="button">
+    </form>
+    <a href="/signup" class="signup">新規登録はこちら</a>
+</div>
+
+<script src="/js/style_login.css"></script>

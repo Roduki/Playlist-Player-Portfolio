@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="jp">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="/css/style_movie.css" rel="stylesheet" type="text/css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="playlist">
+            <h1><%= videos[playlistId].name %></h1>
+        
+            <% for(let i=0; i < videos[playlistId].videolist.length; i++){ %>
+                
+                <div class="playlist-container">
+                    
+                    <div class="play-button" id="play-music" data-video-id="<%= videos[playlistId].videolist[i].Vid %>" data-video-name="<%= videos[playlistId].videolist[i].Vname %>"  ></div>
+                    <div id="thumbnail<%= i %>" class="thumbnail"></div>
+                    <div class="overlay-parent">
+                        <div class="overlay"></div>
+                    </div>
+                    <div>
+                        <p><%= videos[playlistId].videolist[i].Vname %></p>
+                    </div>
+        
+                    <form action="/delete" method="POST">
+                        <input type="hidden" name="videoId" value="<%= videos[playlistId].videolist[i].Vid %>">
+                        <button type="submit" class="delete-button"></button>
+                    </form>
+        
+                </div>
+        
+            <% } %>
+        </div>
+        
+        <div style="text-align: center;">
+            <h3 id="plaing-video-name"></h3>
+        </div>
+        
+        <!-- 再生ボタン -->
+        <div class="play-container">
+            <div class="replay-10" id="replay-10"></div>
+            <div class="play-previous half-transparent" id="play-previous"></div>
+            <div class="play-pause-button" id="play-pause-button"></div>
+            <div class="play-next" id="play-next"></div>
+            <div class="forward-10" id="forward-10"></div>
+        </div>
+        <div class="play-container">
+            <div class="Isshuffle" id="Isshuffle"></div>
+            <div class="Isrepeat" id="Isrepeat"></div>
+            <div class="volume" id="volume"></div>
+            <input type="range" id="volume_var" min="0" max="100"> 
+        </div>
+        
+        
+        <!-- 動画 -->
+        <div class="youtube">
+            <div id="movie"></div>
+        </div>
+    </div>
+</body>
+
+
+<script>
+    var serverVideos = JSON.parse('<%- JSON.stringify(videos[playlistId].videolist) %>');
+</script>
+
+<script src="/js/script_movie.js"></script>

@@ -1,0 +1,11 @@
+# パスワードやAPIキー（公開しない）
+.env
+
+# npm install で作られるもの
+node_modules/
+
+# OSやエディタが作るもの
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

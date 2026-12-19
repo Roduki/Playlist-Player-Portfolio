@@ -1,0 +1,177 @@
+.youtube{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding-bottom: 56.25%;
+  }
+  .youtube iframe{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%; /*ここ消せば音だけ*/
+    height: 0%; /*ここ消せば音だけ*/
+    border: none; /*境界線の打ち消し*/
+  }
+
+
+  .playlist{
+    text-align: center;
+  }
+
+  .playlist-container{
+    display: flex;
+
+    align-items: center;
+    gap: 20px;  /* 要素間の間隔 */
+  }
+
+  .play-button{
+    background-image: url(../img/play.svg);
+    background-size: contain;
+    width: 50px;
+    height: 50px;
+    background-repeat: none;
+}
+
+.play-button:hover {
+    opacity: 0.7;  /* ホバー時に少し透明に */
+}
+
+.thumbnail{
+
+  width: 250px; 
+  height: 150px; 
+  border: none; /*境界線の打ち消し*/ 
+}
+
+.overlay-parent{
+  display: flex;
+  position: absolute;
+
+  left: 10vh;
+}
+
+.overlay{
+  width: 300px;
+  height: 150px;
+
+  background: transparent; /* 透明のカバー */ 
+}
+
+.delete-button{
+  background-image: url(../img/delete.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+  background-color: transparent;
+  border: none;
+}
+
+
+
+
+
+.play-container{
+  display: flex;
+  justify-content: center; /* 水平方向中央揃え */
+  align-items: center; /* 垂直方向中央揃え */
+  gap: 20px;
+}
+
+.play-pause-button
+{
+  background-image: url(../img/play.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+
+}
+.playing{
+  background-image: url(../img/pause.svg);
+}
+
+.play-next{
+  background-image: url(../img/play-next.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+}
+
+.play-previous{
+  background-image: url(../img/play-previous.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+}
+.half-transparent{
+  opacity: 0.6;
+}
+
+.forward-10{
+  background-image: url(../img/forward-10.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+}
+
+.replay-10{
+  background-image: url(../img/replay-10.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+}
+
+.Isshuffle{
+  background-image: url(../img/shuffle.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+}
+.shuffle_on{
+  background-image: url(../img/shuffle_on.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+}
+.Isrepeat{
+  background-image: url(../img/repeat.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+}
+.repeat_on{
+  background-image: url(../img/repeat_on.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+}
+.volume{
+  background-image: url(../img/volume.svg);
+  background-size: contain;
+  width: 50px;
+  height: 50px;
+  background-repeat: none;
+}
+.mute{
+  background-image: url(../img/mute.svg);
+}
+
+
+body{
+  height: 100vh;
+}
+.container{
+  width: 95%;
+  height: 95%; /* 親要素が明確にheight指定されていないと動作しない */
+  margin: auto;
+}

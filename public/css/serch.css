@@ -1,0 +1,12 @@
+.searched_list{
+    display: flex;
+    gap: 10px;
+    align-items: center;  /* 垂直方向の中央揃え */
+
+    margin-top: 20px;
+}
+
+.add_movie{
+    border-radius: 20px;
+    
+}
