@@ -70,4 +70,4 @@ CREATE TABLE users (
 ## 使用した素材
 
 - アイコン：[Material Symbols](https://fonts.google.com/icons)（Google）
-- 画面の画像に写っている動画：[Blender Studio](https://studio.blender.org/) の短編アニメーション
+- 画面の画像に写っている動画：Eve のミュージックビデオ（YouTube）
