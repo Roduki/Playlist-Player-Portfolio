@@ -70,4 +70,4 @@ CREATE TABLE users (
 ## 使用した素材
 
 - アイコン：[Material Symbols](https://fonts.google.com/icons)（Google）
-- 画面の画像に写っている動画：Eve のミュージックビデオ（YouTube）
+- 画面の画像に写っている動画：Eve のミュージックビデオ（[使用ガイドライン](https://eveofficial.com/news/20170901131854238.html)）
